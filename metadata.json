@@ -1,0 +1,6 @@
+{
+  "name": "Ira",
+  "description": "Voice-first Hindi AI companion with animated light character, memory, and daily Your World picks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

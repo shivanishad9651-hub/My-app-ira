@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Ira</string>
+
+    <!-- Status labels -->
+    <string name="status_idle">माइक टैप करके बोलिए</string>
+    <string name="status_listening">सुन रही हूँ</string>
+    <string name="status_thinking">सोच रही हूँ</string>
+    <string name="status_speaking">बोल रही हूँ</string>
+
+    <!-- Orb labels -->
+    <string name="orb_memory">Memory</string>
+    <string name="orb_skills">Skills</string>
+    <string name="orb_character">Character</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_settings">सेटिंग्स खोलें</string>
+    <string name="cd_mic_button">बोलने या रोकने के लिए टैप करें</string>
+    <string name="cd_your_world">Your World खोलें</string>
+    <string name="cd_type_message">टाइप करके लिखें</string>
+    <string name="cd_send_message">संदेश भेजें</string>
+    <string name="cd_close">बंद करें</string>
+    <string name="cd_history">बातचीत का इतिहास</string>
+
+    <!-- Permissions & Errors -->
+    <string name="mic_permission_denied_friendly">माइक की अनुमति नहीं मिली, इसलिए मैं आपकी आवाज़ नहीं सुन पा रही हूँ। कृपया अनुमति दें या टाइप करके बात करें।</string>
+    <string name="mic_permission_grant">अनुमति दें</string>
+    <string name="speech_unavailable_friendly">इस फ़ोन पर वॉइस पहचान उपलब्ध नहीं है, आप टाइप करके मुझसे बात कर सकते हैं।</string>
+    <string name="error_generic_hindi">अरे, अभी कनेक्शन में थोड़ी दिक्कत आ गई। एक बार फिर कोशिश करें?</string>
+    <string name="error_timeout_hindi">थोड़ा ज़्यादा समय लग रहा है, कृपया एक बार फिर बोलिए।</string>
+
+    <!-- Settings -->
+    <string name="settings_title">इरा सेटिंग्स</string>
+    <string name="settings_name_label">आपका नाम</string>
+    <string name="settings_name_placeholder">अपना नाम लिखें</string>
+    <string name="settings_save_name">नाम सहेजें</string>
+    <string name="settings_mode_label">इरा का रूप (Character Mode)</string>
+    <string name="mode_dost">दोस्त (Dost)</string>
+    <string name="mode_dost_desc">सच्ची दोस्त की तरह गर्मजोशी से बात और ज़रूरत पर सिखाना</string>
+    <string name="mode_teacher">टीचर (Teacher)</string>
+    <string name="mode_teacher_desc">हर बात आसान हिंदी और उदाहरण के साथ step-by-step समझाना</string>
+    <string name="mode_assistant">असिस्टेंट (Assistant)</string>
+    <string name="mode_assistant_desc">सीधी, सटीक और कम शब्दों में काम की मदद</string>
+    <string name="settings_memory_label">इरा की यादें (Memory)</string>
+    <string name="settings_memory_empty">अभी आपने अपने बारे में ज़्यादा कुछ साझा नहीं किया है।</string>
+    <string name="settings_clear_memory">मेमोरी साफ़ करें</string>
+    <string name="settings_clear_confirm_title">मेमोरी साफ़ करें?</string>
+    <string name="settings_clear_confirm_body">इरा आपका नाम, याद की गई बातें और आज के Your World सुझाव भूल जाएगी।</string>
+    <string name="settings_confirm">हाँ, साफ़ करें</string>
+    <string name="settings_cancel">रद्द करें</string>
+
+    <!-- Your World -->
+    <string name="your_world_title">Your World</string>
+    <string name="your_world_subtitle">आज आपके लिए तीन ख़ास बातें</string>
+    <string name="your_world_loading">आज की ताज़ा जानकारी ढूँढ रही हूँ…</string>
+    <string name="your_world_summary_title">Today\'s summary</string>
+    <string name="your_world_onboarding_title">आइए, पहले एक-दूसरे को थोड़ा जान लें</string>
+    <string name="your_world_onboarding_desc">अपने काम या पढ़ाई, पसंद और लक्ष्यों के बारे में 2-3 बातें बताइए ताकि मैं हर दिन आपके लिए काम की तीन अपडेट ला सकूँ।</string>
+    <string name="your_world_answer_by_voice">बोलकर बताएं</string>
+    <string name="your_world_refresh">ताज़ा करें</string>
+    <string name="type_hint">यहाँ लिखें…</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "497468511543",
+    "project_id": "ira-454be",
+    "storage_bucket": "ira-454be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:497468511543:android:b2e92976000b662af576b2",
+        "android_client_info": {
+          "package_name": "com.aistudio.iracompanion.kxvrpm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPn478D-Rx0thhWYd9_CC211fZWDpLx5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
